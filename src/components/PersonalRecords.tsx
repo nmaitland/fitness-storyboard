@@ -2,9 +2,9 @@
 import { Card } from "@/components/ui/card";
 
 const records = [
-  { exercise: "Bench Press", weight: "225 lbs", date: "Mar 15" },
-  { exercise: "Squat", weight: "315 lbs", date: "Mar 12" },
-  { exercise: "Deadlift", weight: "405 lbs", date: "Mar 10" },
+  { exercise: "Bench Press", weight: "100 kg", date: "Mar 15" },
+  { exercise: "Squat", weight: "140 kg", date: "Mar 12" },
+  { exercise: "Deadlift", weight: "180 kg", date: "Mar 10" },
 ];
 
 export const PersonalRecords = () => {

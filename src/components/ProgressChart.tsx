@@ -3,12 +3,12 @@ import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'rec
 import { Card } from "@/components/ui/card";
 
 const data = [
-  { date: 'Week 1', weight: 180 },
-  { date: 'Week 2', weight: 178 },
-  { date: 'Week 3', weight: 176 },
-  { date: 'Week 4', weight: 175 },
-  { date: 'Week 5', weight: 173 },
-  { date: 'Week 6', weight: 172 },
+  { date: 'Week 1', weight: 82 },
+  { date: 'Week 2', weight: 81 },
+  { date: 'Week 3', weight: 80 },
+  { date: 'Week 4', weight: 79.5 },
+  { date: 'Week 5', weight: 78.5 },
+  { date: 'Week 6', weight: 78 },
 ];
 
 export const ProgressChart = () => {
@@ -30,7 +30,7 @@ export const ProgressChart = () => {
               fontSize={12}
               tickLine={false}
               axisLine={false}
-              tickFormatter={(value) => `${value}lbs`}
+              tickFormatter={(value) => `${value}kg`}
             />
             <Tooltip
               contentStyle={{
